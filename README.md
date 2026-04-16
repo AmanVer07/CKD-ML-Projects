@@ -21,6 +21,9 @@ This project focuses on predicting Chronic Kidney Disease (CKD) using machine le
 - Logistic Regression
 - Decision Tree
 - Random Forest
+- Gradient Boosting
+- KNN
+  
 
 ##  Results
 Achieved high accuracy with optimized model performance.
